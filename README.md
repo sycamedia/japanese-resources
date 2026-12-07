@@ -30,6 +30,7 @@ Collection of Japanese language-learning resources (and related things) that I h
 ## Reading
 
 - **[Free Tadoku Books](https://tadoku.org/japanese/en/free-books-en/)** - Free books for learners. (Thanks, Shimomura-sensei!)
+- **[JLPT Read](https://jlptread.com/articles)** 💵📱▶️🌐 - Graded Japanese stories (JLPT N5–N1) with toggleable furigana, audio narration, click-to-lookup dictionary, and free kanji/kana/furigana tools.
 - **[Japanese Stories for Language Learners](https://www.tuttlepublishing.com/japan/japanese-stories-for-language-learners)** 💵📖 - Book of short stories with English and Japanese text and accompanying audio. 
 - **[NHK News Web Easy](https://www3.nhk.or.jp/news/easy/)** - News articles and videos for learners.
 - **[Satori Reader](https://www.satorireader.com/)** 💵🦀 - Collection of story series in various genres.
